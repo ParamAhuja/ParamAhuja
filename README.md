@@ -1,8 +1,12 @@
 <div align="center">
-  <img width="100%" src="./assets/neural-hud.svg" alt="Param Ahuja — Neural HUD" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:ff007f,50:7928ca,100:00dfd8&height=200&section=header&text=Param%20Ahuja&fontSize=54&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=AI%2FML%20Engineer%20%E2%80%A2%20Systems%20Builder&descAlignY=63&descSize=18" alt="Param Ahuja Banner" />
 </div>
 
-<br />
+<div align="center">
+  <a href="https://github.com/ParamAhuja">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=900&color=00DFD8&center=true&vCenter=true&width=720&lines=Training+leaner+LLMs+with+PEFT+%26+QLoRA;Building+multi-agent+systems+%26+streaming+APIs;Shipping+local-first+software;Turning+ML+research+into+production+systems" alt="Typing SVG" />
+  </a>
+</div>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/param-ahuja-548b00263/"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
