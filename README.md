@@ -1,49 +1,107 @@
-<h1 align="center">Hi 👋, I'm Param Ahuja</h1>
-<h3 align="center">A passionate developer from India</h3>
-<img align="right" alt="Coding" width="400" src="https://stemettes.org/zine/wp-content/uploads/sites/3/2021/12/custom-erp-software-development.gif">
+<div align="center">
+  <img width="100%" src="./assets/neural-hud.svg" alt="Param Ahuja — Neural HUD" />
+</div>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ParamAhuja&label=Profile%20views&color=0e75b6&style=flat" alt="ParamAhuja" /> </p>
+<br />
 
-
-
-- 🔭 I’m currently working on **Various projects.**
-
-- 🌱 I’m currently learning **ML and Data Science**
-
-- 📫  You can contact me at **paramahuja04@gmail.com**
- 
-- 📄 See my portfolio at [paramahuja.me](https://paramahuja.me/)
-
-- 👨‍💻 All of my projects are available at [coming-soon](coming-soon)
-
-- 📔 My resources are available at [coming-soon](coming-soon)
-
-- ⚡  **looking forward to connect with people and contributing in something new**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://github.com/ParamAhuja" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="ParamAhuja" height="30" width="40" /></a>
-<!-- <a href="https://twitter.com/silentk47856927" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="ParamAhuja" height="30" width="40" /></a> -->
-<a href="https://www.linkedin.com/in/param-ahuja-548b00263/" target="blank"><img align="center" src="https://content.linkedin.com/content/dam/me/business/en-us/amp/brand-site/v2/bg/LI-Bug.svg.original.svg" alt="ParamAhuja" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/param-ahuja-548b00263/"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
+  <a href="https://huggingface.co/ParamDev"><img src="https://img.shields.io/badge/Hugging_Face-161b22?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Hugging Face" /></a>
+  <a href="https://leetcode.com/u/Pam_Dev/"><img src="https://img.shields.io/badge/LeetCode-161b22?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" /></a>
+  <a href="mailto:paramahuja04@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
 </p>
 
-<!-- <h3 align="left">Languages and Tools:</h3> -->
-<!-- <p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p> -->
-<!-- <h3 align="left">Support:</h3> -->
-<!-- <p><a href="https://www.buymeacoffee.com/ParamAhuja"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="ParamAhuja" /></a></p><br><br> -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ParamAhuja&label=Views&color=161b22&style=flat-square" alt="Profile Views" />
+</p>
 
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:ff007f,50:7928ca,100:00dfd8&height=3" alt="Divider" />
+</div>
 
+### `whoami.py`
 
+```python
+class Param:
+    def __init__(self):
+        self.focus = [
+            "Machine Learning, LLMs & PEFT",
+            "Multi-Agent Systems & Applied AI",
+            "High-Throughput APIs & Backend Architecture",
+            "Local-First Apps & Zero-Knowledge Security",
+        ]
+        self.currently = "Experimenting, building, and learning along the way"
 
----
-<details>
-  <summary>:zap: Github Stats</summary> 
+    def open_to(self):
+        return ["Interesting Problems", "Open-Source", "Collaborations"]
+```
 
-![Param's's github stats](https://github-readme-stats.vercel.app/api?username=ParamAhuja&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ParamAhuja&layout=compact&theme=radical)
- <a href="http://www.github.com/scottwright-dev"><img src="https://github-readme-streak-stats.herokuapp.com?user=ParamAhuja&theme=dark" /></a>
-</details>
-<!---
-ParamAhuja/ParamAhuja is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00dfd8,50:7928ca,100:ff007f&height=3" alt="Divider" />
+</div>
+
+### `Tech Stack`
+
+**Languages**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+
+**AI & Machine Learning**  
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face_%28PEFT_%26_TRL%29-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![CrewAI](https://img.shields.io/badge/CrewAI-FF4B4B?style=flat-square)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-0052CC?style=flat-square)
+
+**Backend, APIs & Cloud**  
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+![RESTful APIs](https://img.shields.io/badge/RESTful_APIs-02569B?style=flat-square)
+![SSE](https://img.shields.io/badge/Server--Sent_Events_%28SSE%29-7928CA?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
+
+**Mobile, Security & Testing**  
+![Android](https://img.shields.io/badge/Android_%28Room_DB%29-3DDC84?style=flat-square&logo=android&logoColor=black)
+![AES-256-GCM](https://img.shields.io/badge/AES--256--GCM-238636?style=flat-square)
+![Argon2id / PBKDF2](https://img.shields.io/badge/Argon2id_%2F_PBKDF2-238636?style=flat-square)
+![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat-square)
+
+**Developer Tools & Compute**  
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Weights & Biases](https://img.shields.io/badge/Weights_%26_Biases-FFBE00?style=flat-square&logo=weightsandbiases&logoColor=black)
+![TensorBoard](https://img.shields.io/badge/TensorBoard-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white)
+![Vast.ai](https://img.shields.io/badge/Vast.ai-0E75B6?style=flat-square)
+
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:ff007f,50:7928ca,100:00dfd8&height=3" alt="Divider" />
+</div>
+
+### `GitHub Metrics`
+
+<div align="center">
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ParamAhuja&theme=2077" alt="GitHub Stats" />
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ParamAhuja&theme=2077" alt="Top Languages" />
+  <br />
+  <img src="https://streak-stats.demolab.com/?user=ParamAhuja&background=0D1117&border=7928CA&stroke=7928CA&ring=FF007F&fire=00DFD8&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00DFD8&sideLabels=FF007F&dates=94A3B8" alt="GitHub Streak" />
+</div>
+
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00dfd8,50:7928ca,100:ff007f&height=100&section=footer" alt="Footer" />
+</div>
