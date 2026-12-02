@@ -9,13 +9,6 @@
 </div>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/param-ahuja-548b00263/"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
-  <a href="https://huggingface.co/ParamDev"><img src="https://img.shields.io/badge/Hugging_Face-161b22?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Hugging Face" /></a>
-  <a href="https://leetcode.com/u/Pam_Dev/"><img src="https://img.shields.io/badge/LeetCode-161b22?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" /></a>
-  <a href="mailto:paramahuja04@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
-</p>
-
-<p align="center">
   <img src="https://komarev.com/ghpvc/?username=ParamAhuja&label=Views&color=161b22&style=flat-square" alt="Profile Views" />
 </p>
 
